@@ -4,7 +4,8 @@
   "type": "module",
   "description": "Type-check tooling for the extensions in this repo. Nothing here is published.",
   "scripts": {
-    "check": "tsc --noEmit -p ."
+    "check": "tsc --noEmit -p .",
+    "test": "node scripts/validate.mjs"
   },
   "devDependencies": {
     "@animalabs/agent-framework": "^0.21.0",

@@ -60,8 +60,11 @@ class PinboardModule implements Module {
 
   private ctx: ModuleContext | null = null;
   private pins: string[] = [];
+  private readonly maxPins: number;
 
-  constructor(private readonly maxPins: number) {}
+  constructor(maxPins: number) {
+    this.maxPins = maxPins;
+  }
 
   async start(ctx: ModuleContext): Promise<void> {
     this.ctx = ctx;
